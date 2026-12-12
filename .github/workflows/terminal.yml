@@ -1,0 +1,23 @@
+
+name: Update Trading Terminal
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  terminal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hanzlabaig-dev/gh-trading-terminal@v1
+        with:
+          username: ITRecruitersachin
+          days: 365
+          theme: tradingview
+          token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
