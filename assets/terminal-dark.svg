@@ -13,7 +13,7 @@
 <circle cx="893" cy="23" r="3.5" fill="#26a69a"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle><text x="946" y="27" font-size="10" fill="#26a69a" text-anchor="end" font-weight="700" letter-spacing="1">LIVE</text>
 <line x1="12" y1="46" x2="948" y2="46" stroke="#2a2e39"/>
 <text x="14" y="59" font-size="9" fill="#787b86">1D  2025-12-21 &gt; 2026-12-20  365 SESSIONS  SRC GITHUB GRAPHQL</text>
-<text x="946" y="59" font-size="9" fill="#787b86" text-anchor="end">UPDATED 2026-12-20 17:16Z</text>
+<text x="946" y="59" font-size="9" fill="#787b86" text-anchor="end">UPDATED 2026-12-20 21:31Z</text>
 <rect x="12" y="68" width="628" height="420" rx="4" fill="#1a1e2c" stroke="#2a2e39"/>
 <line x1="12" y1="392" x2="588" y2="392" stroke="#2a2e39" stroke-dasharray="2 4"/><text x="594" y="395.5" font-size="9" fill="#787b86">0</text>
 <line x1="12" y1="292" x2="588" y2="292" stroke="#2a2e39" stroke-dasharray="2 4"/><text x="594" y="295.5" font-size="9" fill="#787b86">5</text>
