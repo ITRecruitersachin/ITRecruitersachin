@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="7680" height="2160" viewBox="0 0 1920 540" role="img"
+ aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Sachin R. — Matrix Recruitment Intelligence Command Center</title>
+<desc id="svgDesc">A detailed animated neon-green Matrix-style recruiting banner featuring current US technology hiring requirements: Forward Deployed Engineer, Salesforce Data 360 Architect, Adobe Enterprise Architect, and Palantir. No person or US map. Includes a LinkedIn contact link.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#010703"/><stop offset=".48" stop-color="#031409"/><stop offset="1" stop-color="#000602"/>
+  </linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00FF75"/><stop offset=".48" stop-color="#B8FFD0"/><stop offset="1" stop-color="#00E85A"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#082513" stop-opacity=".97"/><stop offset="1" stop-color="#031008" stop-opacity=".98"/>
+  </linearGradient>
+  <radialGradient id="aura">
+    <stop offset="0" stop-color="#00FF62" stop-opacity=".19"/><stop offset="1" stop-color="#00FF62" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="3.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="13"/>
+  </filter>
+  <pattern id="microgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#42FF8A" stroke-opacity=".07" stroke-width=".7"/>
+  </pattern>
+  <clipPath id="clip"><rect width="1920" height="540" rx="20"/></clipPath>
+  <g id="rain">
+    <text x="0" y="0">0</text><text x="0" y="18">1</text><text x="0" y="36">ア</text>
+    <text x="0" y="54">7</text><text x="0" y="72">ネ</text><text x="0" y="90">0</text>
+    <text x="0" y="108">カ</text><text x="0" y="126">4</text><text x="0" y="144">ミ</text>
+    <text x="0" y="162">1</text><text x="0" y="180">ラ</text><text x="0" y="198">8</text>
+  </g>
+</defs>
+<style>
+  text{font-family:Consolas,'Courier New',monospace}
+  .rain{font-size:13px;fill:#25FF78;opacity:.24}
+  .rainhead{fill:#D4FFE2;filter:url(#glow);opacity:.9}
+  .matrixA{animation:fallA 13s linear infinite}
+  .matrixB{animation:fallB 17s linear infinite}
+  .matrixC{animation:fallC 21s linear infinite}
+  @keyframes fallA{from{transform:translateY(-230px)}to{transform:translateY(570px)}}
+  @keyframes fallB{from{transform:translateY(-500px)}to{transform:translateY(540px)}}
+  @keyframes fallC{from{transform:translateY(-350px)}to{transform:translateY(650px)}}
+  .pulse{animation:pulse 3.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.65}50%{opacity:1}}
+  .scan{animation:scan 9s ease-in-out infinite}
+  @keyframes scan{0%,100%{transform:translateY(0);opacity:.06}50%{transform:translateY(370px);opacity:.32}}
+  .orbit{transform-origin:1695px 150px;animation:orbit 36s linear infinite}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  .dash{stroke-dasharray:8 14;animation:dash 22s linear infinite}
+  @keyframes dash{to{stroke-dashoffset:-440}}
+  .blink{animation:blink 1.8s steps(2,end) infinite}
+  @keyframes blink{50%{opacity:.18}}
+  .title{font-size:51px;font-weight:bold;letter-spacing:7px;fill:url(#neon);filter:url(#glow)}
+  .sub{font-size:17px;letter-spacing:3px;fill:#C7FFD8}
+  .muted{fill:#70B989}
+  .label{font-size:12px;letter-spacing:2.5px;fill:#70A981}
+  .cardhead{font-size:17px;font-weight:bold;letter-spacing:.8px;fill:#D9FFE4}
+  .cardline{font-size:12.5px;fill:#8FE6A9}
+  .tiny{font-size:10px;letter-spacing:1.5px;fill:#57966A}
+  .chip{font-size:11px;letter-spacing:.8px;font-weight:bold;fill:#B9FBCB}
+  .frame{fill:url(#panel);stroke:#16C957;stroke-opacity:.55;stroke-width:1.2}
+  .edge{fill:none;stroke:#28FF72;stroke-width:1.3;stroke-opacity:.7}
+  .icon{fill:none;stroke:#6CFF9B;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  @media(prefers-reduced-motion:reduce){.matrixA,.matrixB,.matrixC,.pulse,.scan,.orbit,.dash,.blink{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1920" height="540" fill="url(#bg)"/>
+  <rect width="1920" height="540" fill="url(#microgrid)"/>
+  <ellipse cx="960" cy="170" rx="850" ry="320" fill="url(#aura)"/>
+  <!-- subtle falling code columns -->
+  <g class="rain matrixA" transform="translate(80 -100)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixB" transform="translate(220 -200)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixC" transform="translate(390 -300)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixB" transform="translate(570 -80)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixA" transform="translate(750 -180)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixC" transform="translate(930 -250)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixB" transform="translate(1110 -120)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixA" transform="translate(1290 -300)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixC" transform="translate(1480 -180)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixB" transform="translate(1660 -250)"><use xlink:href="#rain"/></g>
+  <g class="rain matrixA" transform="translate(1840 -100)"><use xlink:href="#rain"/></g>
+  <path class="scan" d="M0 0H1920" stroke="#4CFF91" stroke-width="1.2"/>
+
+  <!-- header -->
+  <path d="M38 35H1882" stroke="#1D9D4C" stroke-opacity=".55"/>
+  <text x="58" y="61" class="label">RECRUITVERSE™  /  TALENT INTELLIGENCE NETWORK</text>
+  <g transform="translate(1575 34)">
+    <rect width="286" height="43" rx="4" fill="#062411" stroke="#1DFF67" stroke-opacity=".8"/>
+    <circle class="pulse" cx="22" cy="21.5" r="5" fill="#30FF79" filter="url(#glow)"/>
+    <text x="42" y="27" font-size="16" font-weight="bold" letter-spacing="3" fill="#C7FFD5">HIRING NOW</text>
+    <path d="M258 14l8 7.5-8 7.5" fill="none" stroke="#54FF8A" stroke-width="2"/>
+  </g>
+
+  <!-- identity -->
+  <text x="58" y="132" class="title">SACHIN R.</text>
+  <text x="61" y="164" class="sub">SENIOR US TECHNICAL RECRUITER</text>
+  <text x="61" y="191" font-size="13" letter-spacing="2" fill="#6BDB91">AI &amp; ENTERPRISE TECHNOLOGY TALENT ACQUISITION</text>
+  <text x="61" y="221" font-size="12" fill="#7FB894">US MARKET  /  DIRECT CLIENT  /  MSP-VMS  /  RPO  /  FORTUNE 500</text>
+  <g transform="translate(61 239)">
+    <rect width="168" height="27" rx="3" fill="#0A2B15" stroke="#1ACB58" stroke-opacity=".55"/>
+    <text x="13" y="18" class="chip">12+ YEARS EXPERIENCE</text>
+    <rect x="180" width="142" height="27" rx="3" fill="#0A2B15" stroke="#1ACB58" stroke-opacity=".55"/>
+    <text x="194" y="18" class="chip">US TALENT MARKET</text>
+    <rect x="334" width="142" height="27" rx="3" fill="#0A2B15" stroke="#1ACB58" stroke-opacity=".55"/>
+    <text x="348" y="18" class="chip">AI-ERA RECRUITING</text>
+  </g>
+
+  <!-- abstract system geometry, no person / no map -->
+  <g opacity=".8">
+    <circle cx="1695" cy="164" r="103" fill="none" stroke="#0C8F3D" stroke-opacity=".35"/>
+    <circle cx="1695" cy="164" r="77" fill="none" stroke="#31FF79" stroke-opacity=".5" stroke-dasharray="3 9"/>
+    <circle class="orbit" cx="1695" cy="164" r="94" fill="none" stroke="#8AFFB1" stroke-width="2" stroke-dasharray="2 28"/>
+    <path d="M1585 164H1805M1695 54V274M1617 86L1773 242M1773 86L1617 242" stroke="#1A9D4A" stroke-opacity=".28"/>
+    <circle cx="1695" cy="164" r="31" fill="#0A2B15" stroke="#4AFF8B" stroke-width="1.5"/>
+    <path d="M1680 164h30M1695 149v30" stroke="#A7FFC1" stroke-width="2"/>
+    <text x="1695" y="215" text-anchor="middle" class="tiny">TALENT / SIGNAL / MATCH</text>
+  </g>
+
+  <!-- section heading -->
+  <path d="M58 294H1862" stroke="#168A3F" stroke-opacity=".65"/>
+  <text x="60" y="318" class="label">ACTIVE SPECIALIST REQUIREMENTS</text>
+  <text x="1860" y="318" text-anchor="end" class="tiny">US TECHNOLOGY HIRING PIPELINE  /  2027</text>
+
+  <!-- requirement cards -->
+  <g transform="translate(58 337)">
+    <rect class="frame" width="430" height="130" rx="7"/>
+    <path d="M0 24V7H17M413 0h10v17M0 113v10h17M413 130h10v-17" class="edge"/>
+    <rect x="17" y="17" width="34" height="34" rx="4" fill="#0C3B1D" stroke="#36FF7E"/>
+    <path class="icon" d="M26 34q0-9 8-9t8 9v7H26zM22 35v5m24-5v5M30 45h8"/>
+    <text x="66" y="31" class="cardhead">FORWARD DEPLOYED ENGINEER</text>
+    <text x="66" y="51" font-size="11" fill="#8BFFAC">(FDE)  /  PRODUCTION AGENTIC AI</text>
+    <path d="M18 64H412" stroke="#1A8540" stroke-opacity=".6"/>
+    <text x="20" y="85" class="cardline">Multi-Agent Systems  ·  LangGraph  ·  CrewAI</text>
+    <text x="20" y="105" class="cardline">Advanced RAG  ·  LLM Evaluation  ·  Observability</text>
+    <text x="20" y="121" class="tiny">PYTHON  /  CLOUD  /  DOCKER  /  KUBERNETES  /  CI-CD</text>
+  </g>
+  <g transform="translate(503 337)">
+    <rect class="frame" width="430" height="130" rx="7"/>
+    <path d="M0 24V7H17M413 0h10v17M0 113v10h17M413 130h10v-17" class="edge"/>
+    <rect x="17" y="17" width="34" height="34" rx="4" fill="#0C3B1D" stroke="#36FF7E"/>
+    <path class="icon" d="M25 25h18v17H25zM29 30h10M29 35h10M29 40h6"/>
+    <text x="66" y="31" class="cardhead">SALESFORCE DATA 360 ARCHITECT</text>
+    <text x="66" y="51" font-size="11" fill="#8BFFAC">DATA CLOUD  /  ENTERPRISE ARCHITECTURE</text>
+    <path d="M18 64H412" stroke="#1A8540" stroke-opacity=".6"/>
+    <text x="20" y="85" class="cardline">Data 360  ·  Data Cloud  ·  Agentforce</text>
+    <text x="20" y="105" class="cardline">Marketing Cloud  ·  Enterprise Integration</text>
+    <text x="20" y="121" class="tiny">DATA ARCHITECTURE  /  CUSTOMER 360  /  IMPLEMENTATION</text>
+  </g>
+  <g transform="translate(948 337)">
+    <rect class="frame" width="430" height="130" rx="7"/>
+    <path d="M0 24V7H17M413 0h10v17M0 113v10h17M413 130h10v-17" class="edge"/>
+    <rect x="17" y="17" width="34" height="34" rx="4" fill="#0C3B1D" stroke="#36FF7E"/>
+    <path class="icon" d="M24 43V25h20v18M29 30h10M29 35h10M29 40h6"/>
+    <text x="66" y="31" class="cardhead">ADOBE ENTERPRISE ARCHITECT</text>
+    <text x="66" y="51" font-size="11" fill="#8BFFAC">DIGITAL EXPERIENCE  /  MARTECH</text>
+    <path d="M18 64H412" stroke="#1A8540" stroke-opacity=".6"/>
+    <text x="20" y="85" class="cardline">AEM  ·  Adobe Experience Platform  ·  AEP</text>
+    <text x="20" y="105" class="cardline">Experience Cloud  ·  Personalization  ·  MKTG</text>
+    <text x="20" y="121" class="tiny">PLATFORM ARCHITECTURE  /  INTEGRATION  /  DIGITAL</text>
+  </g>
+  <g transform="translate(1393 337)">
+    <rect class="frame" width="469" height="130" rx="7"/>
+    <path d="M0 24V7H17M452 0h17v17M0 113v10h17M452 130h17v-17" class="edge"/>
+    <rect x="17" y="17" width="34" height="34" rx="4" fill="#0C3B1D" stroke="#36FF7E"/>
+    <path class="icon" d="M25 43l9-18 9 18M28 37h12"/>
+    <text x="66" y="31" class="cardhead">PALANTIR / FORWARD DEPLOYED AI</text>
+    <text x="66" y="51" font-size="11" fill="#8BFFAC">FOUNDRY  /  AIP  /  ENTERPRISE AI</text>
+    <path d="M18 64H451" stroke="#1A8540" stroke-opacity=".6"/>
+    <text x="20" y="85" class="cardline">Palantir Foundry  ·  AIP  ·  Ontology</text>
+    <text x="20" y="105" class="cardline">LLM Workflows  ·  Data &amp; AI Platform Engineering</text>
+    <text x="20" y="121" class="tiny">CLIENT-FACING  /  HANDS-ON  /  PRODUCTION DELIVERY</text>
+  </g>
+
+  <!-- footer -->
+  <path d="M58 488H1862" stroke="#168A3F" stroke-opacity=".55"/>
+  <text x="60" y="513" class="tiny">RECRUITVERSE™ OS  /  US IT STAFFING  /  TECHNICAL TALENT INTELLIGENCE</text>
+  <g transform="translate(1190 490)">
+    <rect width="672" height="35" rx="4" fill="#062411" stroke="#1BEA63" stroke-opacity=".65"/>
+    <circle cx="18" cy="17.5" r="5" fill="#48FF8A" class="pulse"/>
+    <text x="34" y="22" font-size="11" letter-spacing="1.4" fill="#7ECF97">CONNECT WITH ME</text>
+    <path d="M176 7V28" stroke="#287D43"/>
+    <a xlink:href="https://www.linkedin.com/in/recruitersachin/" target="_blank" rel="noopener noreferrer">
+      <text x="194" y="22" font-size="12" font-weight="bold" fill="#D2FFE0">linkedin.com/in/recruitersachin/</text>
+      <path d="M620 11h12v12h-12M626 17l10-10" stroke="#72FF9E" fill="none" stroke-width="1.4"/>
+    </a>
+  </g>
+  <rect x="1" y="1" width="1918" height="538" rx="19" fill="none" stroke="#25FF73" stroke-opacity=".65" stroke-width="1.4"/>
+  <path class="dash" d="M15 16H1905V524H15Z" fill="none" stroke="#39FF7D" stroke-opacity=".22" stroke-width="1"/>
+</g>
+</svg>
