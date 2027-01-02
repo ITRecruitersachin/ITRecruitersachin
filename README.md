@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Matrix Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=1400&height=90&background=00000000&lines=Sachin+R.;Senior+US+Technical+Recruiter;US+Recruitment+Strategist;Forward+Deployed+Engineer+%7C+Agentic+AI;Salesforce+Data+360+%7C+Adobe+Enterprise+Architect;Palantir+%7C+Cloud+%7C+Enterprise+Technology;Technical+Talent+Acquisition+%7C+Talent+Intelligence)](https://git.io/typing-svg)
+[![RECRUITVERSE Matrix Typing Banner](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=35&duration=2500&pause=900&color=00FF41&center=true&vCenter=true&multiline=true&repeat=true&width=1450&height=180&lines=SACHIN+R.+JAIN;US+TALENT+ACQUISITION+STRATEGIST;HIRING+%7C+FORWARD+DEPLOYED+ENGINEERS;AGENTIC+AI+%7C+MULTI-AGENT+SYSTEMS;PALANTIR+FOUNDRY+%7C+PALANTIR+AIP;SALESFORCE+DATA+360+%7C+ARCHITECTS;ADOBE+AEM+%7C+AEP+%7C+ENTERPRISE+ARCHITECTS;TECHNICAL+TALENT+INTELLIGENCE)](https://git.io/typing-svg)
 
 </div>
 <p align="center"> 
